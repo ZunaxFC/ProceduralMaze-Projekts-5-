@@ -1,0 +1,19 @@
+﻿Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio 2012
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ProceduralMaze (Projekts 5)", "ProceduralMaze (Projekts 5).csproj", "{A12CF84C-4FD1-4B37-94BF-56312A1ED040}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+	Debug|Any CPU = Debug|Any CPU
+	ExportDebug|Any CPU = ExportDebug|Any CPU
+	ExportRelease|Any CPU = ExportRelease|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{A12CF84C-4FD1-4B37-94BF-56312A1ED040}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{A12CF84C-4FD1-4B37-94BF-56312A1ED040}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{A12CF84C-4FD1-4B37-94BF-56312A1ED040}.ExportDebug|Any CPU.ActiveCfg = ExportDebug|Any CPU
+		{A12CF84C-4FD1-4B37-94BF-56312A1ED040}.ExportDebug|Any CPU.Build.0 = ExportDebug|Any CPU
+		{A12CF84C-4FD1-4B37-94BF-56312A1ED040}.ExportRelease|Any CPU.ActiveCfg = ExportRelease|Any CPU
+		{A12CF84C-4FD1-4B37-94BF-56312A1ED040}.ExportRelease|Any CPU.Build.0 = ExportRelease|Any CPU
+	EndGlobalSection
+EndGlobal

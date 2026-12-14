@@ -1,0 +1,6 @@
+[gd_scene format=3 uid="uid://dox675ka6nb07"]
+
+[ext_resource type="Script" uid="uid://myd5t28r156j" path="res://Scripts/MazeGame.cs" id="1_fvd1p"]
+
+[node name="MazeGame" type="Node2D" unique_id=573353558]
+script = ExtResource("1_fvd1p")
